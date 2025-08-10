@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Analyze Funding Request</title>
+    <link rel="stylesheet" href="AnalyzeFunding.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Welcome &lt;Investor&gt;</h1>
+      <div class="content-wrapper">
+        <!-- Sidebar -->
+        <nav class="sidebar">
+          <a href="#">Profile</a>
+          <a href="#">Funding Request</a>
+          <a href="#">Messages</a>
+          <a href="#">Logout</a>
+        </nav>
+
+        <!-- Main Content -->
+        <div class="main-content">
+          <h2>Analyze Funding Request: &lt;Title&gt; by &lt;Innovator&gt;</h2>
+          <div class="table-wrapper">
+            <table>
+              <tbody>
+                <tr>
+                  <td class="label">General Evaluation</td>
+                  <td><textarea></textarea></td>
+                  <td class="label">Financial Analysis</td>
+                  <td><textarea></textarea></td>
+                </tr>
+                <tr>
+                  <td class="label">Risk Assessment</td>
+                  <td><textarea></textarea></td>
+                  <td class="label">Market Potential Analysis</td>
+                  <td><textarea></textarea></td>
+                </tr>
+                <tr>
+                  <td class="label">Scalability Analysis</td>
+                  <td><textarea></textarea></td>
+                  <td class="label">Funding Decision</td>
+                  <td>
+                    <div class="radio-group">
+                      <label>
+                        <input type="radio" name="decision" checked />
+                        <span class="custom-radio"></span> Yes
+                      </label>
+                      <label>
+                        <input type="radio" name="decision" />
+                        <span class="custom-radio"></span> No
+                      </label>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="label">Terms and Conditions</td>
+                  <td colspan="3">
+                    <textarea class="wide-textarea"></textarea>
+                  </td>
+                </tr>
+                <tr>
+                  <td colspan="2"></td>
+                  <td class="label">Funding (Rs.)</td>
+                  <td><input type="text" /></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="submit-wrap">
+            <button>Submit</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Investor Dashboard</title>
+    <link rel="stylesheet" href="LandingPage-Innovator.css" />
+  </head>
+  <body>
+    <div class="dashboard-container">
+      <!-- Header -->
+      <header class="dashboard-header">
+        <h1>Welcome &lt;Innovator&gt;</h1>
+      </header>
+
+      <div class="dashboard-main">
+        <!-- Sidebar -->
+        <aside class="dashboard-sidebar">
+          <nav>
+            <a href="#">Profile</a>
+            <a href="#">Funding Request</a>
+            <a href="#">Messages</a>
+            <a href="#">Logout</a>
+          </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="dashboard-content">
+          <h2>Funding Requests Needing Your Attention</h2>
+
+          <div class="table-container">
+            <table>
+              <thead>
+                <tr>
+                  <th>#</th>
+                  <th>Date</th>
+                  <th>Title</th>
+                  <th>Amount</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>2</td>
+                  <td>08-Apr-24</td>
+                  <td><a href="#">Kubera: Scale up</a></td>
+                  <td class="text-right">30,00,000</td>
+                  <td>In Progress</td>
+                </tr>
+                <tr>
+                  <td>1</td>
+                  <td>10-Oct-23</td>
+                  <td><a href="#">CAMS – Drone</a></td>
+                  <td class="text-right">13,00,000</td>
+                  <td>Open</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h1 class="bottom">Raise New Funding Request</h1>
+        </main>
+
+        <!-- Inbox -->
+        <aside class="dashboard-inbox">
+          <h2>Inbox</h2>
+          <div class="inbox-messages">
+            <div class="message">
+              <p class="timestamp">10-Apr-24, 5:51 PM</p>
+              <p>
+                <span class="sender">SuperVC:</span> Hey could you please update
+                me on the......
+              </p>
+            </div>
+            <div class="message">
+              <p class="timestamp">08-Apr-24, 1:42 AM</p>
+              <p>
+                <span class="sender">Noob34:</span> I am sorry, your funding
+                request does not...
+              </p>
+            </div>
+            <div class="clear-button">
+              <button>Clear</button>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </body>
+</html>
